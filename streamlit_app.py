@@ -15,7 +15,9 @@ st.title("👤안녕하세요"
 col1, col2 = st.columns([1, 2])
 with col1:
     st.markdown("### 프로필")
-    st.write("사진이 읎엉...")
+    st.write("이름: 가혜원")
+    st.write("나이: 21세")
+    st.write("직업:학생")
 
 with col2:
     st.markdown("### 소개")
@@ -24,7 +26,7 @@ with col2:
 # 관심사 섹션
 st.divider()
 st.markdown("### 🎯 관심사")
-st.write("맛있는 것,산책")
+st.write("맛있는 것,산책, 그림 그리기 등등")
 
 # 기술 스택 섹션
 st.markdown("### 💻 기술 스택")

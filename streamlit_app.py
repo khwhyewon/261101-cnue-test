@@ -24,7 +24,7 @@ with col2:
 # 관심사 섹션
 st.divider()
 st.markdown("### 🎯 관심사")
-st.write("이 글을 보는 당신.")
+st.write("맛있는 것,산책")
 
 # 기술 스택 섹션
 st.markdown("### 💻 기술 스택")
